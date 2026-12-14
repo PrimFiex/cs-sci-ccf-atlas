@@ -1,6 +1,10 @@
 # 计算机投稿指南
 
-[打开网站](https://xmj2309353058.github.io/cs-sci-ccf-atlas/) · [计算机 SCI 总表](https://xmj2309353058.github.io/cs-sci-ccf-atlas/#cs/table) · [CCF 会议截稿日历](https://xmj2309353058.github.io/cs-sci-ccf-atlas/#conf/calendar) · [下载 Excel](https://xmj2309353058.github.io/cs-sci-ccf-atlas/CS-Venue-Catalog.xlsx) · [下载离线版](https://xmj2309353058.github.io/cs-sci-ccf-atlas/CS-Venue-Atlas-Offline.zip)
+[打开网站](https://primfiex.github.io/cs-sci-ccf-atlas/) · [计算机 SCI 总表](https://primfiex.github.io/cs-sci-ccf-atlas/#cs/table) · [CCF 会议截稿日历](https://primfiex.github.io/cs-sci-ccf-atlas/#conf/calendar) · [综合 SCI 总表](https://primfiex.github.io/cs-sci-ccf-atlas/#multi/table) · [CCF 期刊总表](https://primfiex.github.io/cs-sci-ccf-atlas/#ccfj/table)
+
+[下载 Excel](https://primfiex.github.io/cs-sci-ccf-atlas/CS-Venue-Catalog.xlsx) · [下载离线版](https://primfiex.github.io/cs-sci-ccf-atlas/CS-Venue-Atlas-Offline.zip) · [分享二维码](https://primfiex.github.io/cs-sci-ccf-atlas/CS-Venue-Atlas-QR.png)
+
+如果 GitHub Pages 暂时无法访问，可从仓库直接下载 [Excel 数据表](https://raw.githubusercontent.com/PrimFiex/cs-sci-ccf-atlas/main/docs/CS-Venue-Catalog.xlsx) 或 [离线版压缩包](https://raw.githubusercontent.com/PrimFiex/cs-sci-ccf-atlas/main/docs/CS-Venue-Atlas-Offline.zip)。解压后双击 HTML 文件即可使用。
 
 按计算机学科、分区、CCF 等级和投稿要求查找期刊与会议。支持四象限分析、组合筛选、比较、投稿笔记、可调权重与会议日历。中文和英文界面可切换。核心检索与分析均在浏览器中完成，无需账号。
 
